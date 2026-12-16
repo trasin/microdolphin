@@ -1,0 +1,27 @@
+{
+  "name": "microdolphin",
+  "version": "1.0.0",
+  "description": "Self-hosted AI short-video pipeline: script → assets → shots → clips → final video → multi-platform publishing",
+  "type": "commonjs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trasin/microdolphin.git"
+  },
+  "keywords": [
+    "ai-video",
+    "short-video",
+    "storyboard",
+    "ffmpeg",
+    "douyin",
+    "kuaishou",
+    "xiaohongshu"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/smoke.js && node scripts/workflow-smoke.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
